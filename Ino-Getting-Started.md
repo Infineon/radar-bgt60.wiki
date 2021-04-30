@@ -19,20 +19,20 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
         <th>Picture</th>
     </tr>
     <tr>
-        <td>MCU</td>
-        <td style="text-align:center"><img src="img/MKR1000.jpg" width=200 ><br>or other MKR-Boards from Arduino</td> <!-- TODO: Also add XMC as MCU -->
+        <td style="text-align:center; vertical-align:middle">MCU</td>
+        <td style="text-align:center; vertical-align:middle"><img src="img/MKR1000.jpg" width=200 ><br>or other MKR-Boards from Arduino</td> <!-- TODO: Also add XMC as MCU -->
     </tr>
     <tr>
-        <td><a href="">60 GHz Radar Shield</a></td>
-        <td style="text-align:center"><img src="img/bgt60-without-background.png" width=200></td>
+        <td style="text-align:center; vertical-align:middle"><a href="">60 GHz Radar Shield</a></td>
+        <td style="text-align:center; vertical-align:middle"><img src="img/bgt60-without-background.png" width=200></td>
     </tr>
     <tr>
-        <td>Pin headers</td>
-        <td style="text-align:center">To solder them to the shield</td>
+        <td style="text-align:center; vertical-align:middle">Pin headers</td>
+        <td style="text-align:center; vertical-align:middle">To solder them to the shield</td>
     </tr>
     <tr>
-        <td>Micro-USB to USB A cable</td>
-        <td style="text-align:center">To connect the Arduino to the computer</td>
+        <td style="text-align:center; vertical-align:middle">Micro-USB to USB A cable</td>
+        <td style="text-align:center; vertical-align:middle">To connect the Arduino to the computer</td>
     </tr>
 </table>
 
