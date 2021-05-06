@@ -8,6 +8,7 @@ List of the basic *BGT60* public API functions:
 * deinit()
 * getMotion()
 * getDirection()
-* getInterruptStatus()
+* enableInterrupt()
+* disableInterrupt()
 
 Find the complete documentation for each function and the rest of the library code structures in the [BGT60 API](linktodoxy) Doxygen docs section. <!-- TODO: Add doxygen link -->

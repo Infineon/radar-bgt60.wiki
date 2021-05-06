@@ -35,7 +35,7 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
 
     AS for the constructor, the same philosophy can be applied to other functions of the public API. In case of Arduino, as a hobbyist and makers environment, clarity and simplicity might prevail over configurability and functionality. Therefore, the [wrapper API](Arduino-API) further hides, group or eliminate certain functionalities.
 
-    FOr each ecosystem and framework, any other criteria can be chosen, hopefully matching as well its code conventions, implementation principles and paradigms.
+    For each ecosystem and framework, any other criteria can be chosen, hopefully matching as well its code conventions, implementation principles and paradigms.
 
 The following part does not apply to the *BGT60* library as it is not used here but the framework concept allows such definitions. So this part is only here for completeness. Please refer to other Infineon framework libraries like the [*Hall Switch*](https://github.com/Infineon/hall-switch) or the [*High-Side-Switch*](https://github.com/Infineon/high-side-switch) which are using this concept.
 
