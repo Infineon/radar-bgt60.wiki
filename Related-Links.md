@@ -7,6 +7,7 @@
 * [Arduino MKR1000](https://store.arduino.cc/arduino-mkr1000-wifi-with-headers-mounted)
 * [Arduino IDE](https://www.arduino.cc/en/software)
 * [PlatformIO](https://platformio.org/)
+* [BGT60LTR11AiP Radar](https://www.infineon.com/cms/media/pss-3dmodels/60ghz-radar-board/)
 
 ## Related Repositories
 * [Infineon Github](https://github.com/Infineon)
