@@ -20,7 +20,7 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
     </tr>
     <tr>
         <td style="text-align:center; vertical-align:middle">MCU</td>
-        <td style="text-align:center; vertical-align:middle"><img src="img/MKR1000.jpg" width=200 ><br>or other MKR-Boards from Arduino</td> <!-- TODO: Also add XMC as MCU -->
+        <td style="text-align:center; vertical-align:middle"><img src="img/MKR1000.jpg" width=200><br>or other MKR-Boards from Arduino<br>&<br><img src="img/XMC1100.jpg" width=200><br>or other XMC-Boards from Infineon</td>
     </tr>
     <tr>
         <td style="text-align:center; vertical-align:middle"><a href="">60 GHz Radar Shield</a></td>
@@ -38,9 +38,9 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
 
 ### Required Software
 
-* [Segger J-Link]() either for Windows or Linux
-* [Arduino IDE]() either for Windows or Linux
-* Installed XMC-for-Arduino for your Arduino IDE <!-- TODO: Check if there are instructions somewhere how to add it to the IDE -->
+* [Segger J-Link](https://www.segger.com/downloads/jlink) either for Windows or Linux
+* [Arduino IDE](https://www.arduino.cc/en/main/software) either for Windows or Linux
+* Installed XMC-for-Arduino for your Arduino IDE (in case you want to use a XMC-Board) <!-- TODO: Check if there are instructions somewhere how to add it to the IDE -->
 * This library installed in the Arduino IDE <!-- TODO: Also check! -->
 
 ### Tutorial
@@ -49,13 +49,13 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
 
 0. **Install the Arduino IDE**. If you are new to Arduino, please [download](https://www.arduino.cc/en/Main/Software) the program and install it first.
 
-1. **Include the XMC boards in the IDE**. The official Arduino boards are already available in the Arduino software, but other third party boards as the Infineon XMC MCU based, need to be explicitly included. Follow the instructions in the [link](https://github.com/Infineon/XMC-for-Arduino#installation-instructions) to add the XMC board family to the Arduino IDE.
+1. **Include the XMC boards in the IDE (if a XMC is used)**. The official Arduino boards are already available in the Arduino software, but other third party boards as the Infineon XMC MCU based, need to be explicitly included. Follow the instructions in the [link](https://github.com/Infineon/XMC-for-Arduino#installation-instructions) to add the XMC board family to the Arduino IDE.
 
 2. **Install the library**. In the Arduino IDE, go to the menu *Sketch > Include library > Library Manager*. Type **60ghz-radar** and install the library.
 
 <img src="" width=500> <!-- TODO: Create a picture of the Library Manager in Arduino with the BGT60 library -->
 
-3. **Additional**. Install additionally the Segger J-Link if you use an Infineon XMC1100 BootKit or XMC4700 RelaxKit.
+3. **Additional**. Install additionally the Segger J-Link if you use an Infineon XMC1100 BootKit, XMC4700 RelaxKit or any other XMC-Board.
 
 #### Hardware Setup
 
