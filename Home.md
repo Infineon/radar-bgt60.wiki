@@ -1,10 +1,12 @@
+# Home
+
 Welcome to the **Infineon 60 GHz Radar C++ library** docs!
 
 <img src="img/bgt60-sensor.jpg" style="max-width:100%;" width="200">
 
 This software enables the usage of the Infineon 60 Ghz Radar in embedded systems and applications. You can find all the related information in this wiki.
 
-### Wiki Sections
+## Wiki Sections
 
 <table>
     <tr>
