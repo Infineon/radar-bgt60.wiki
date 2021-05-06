@@ -51,7 +51,7 @@ The BGT60 needs to be connected with wires to a [compatible]() Raspberry Pi. One
 
 **Note** :warning:: Make sure to connect the **GND-Pin** and the **VIN-Pin** of the radar shield **to the right pins on the Raspberry Pi**. Otherwise the board can be damaged.
 
-## Raspberry Pi Setup
+### Raspberry Pi Setup
 
 Set up a Raspberry Pi with Raspberry Pi OS or similar OS. Check [this website](https://www.raspberrypi.org/software/) for instructions.
 

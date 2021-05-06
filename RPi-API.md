@@ -1,10 +1,10 @@
 # Raspberry Pi API
 
-### Basic API Usage
+## Basic API Usage
 
 Full documentation [here]() <!-- TODO: Add the doxygen link here-->
 
-#### Create An Object From The `Bgt60Rpi` Class
+### Create An Object From The `Bgt60Rpi` Class
 
 To create an object of the radar class you can use the following line of code, which will call the constructor of the class:
 
@@ -14,7 +14,7 @@ Bgt60Rpi radar;
 
 This is creating an object of the *Bgt60Rpi* class with the name *radar*. This name is just a proposal. The instance of the class can be named how ever you want it.
 
-#### Initialize The Radar
+### Initialize The Radar
 
 To initialize all the necessary peripherals of the shield, you can call the begin-function of the class as following:
 
@@ -24,7 +24,7 @@ radar.begin()
 
 Now the hardware is set up and you're able to start sensing.
 
-#### Detecting Motion
+### Detecting Motion
 
 There are two ways to check if the radar is sensing motion or not. The first way is by polling actively the pin of the radar shield. This can be done with the following function:
 
@@ -44,7 +44,7 @@ This functions returns three different states. The first one is `MOTION_APPROACH
 
 In order to use the interrupt mode the user has to call the constructor of the class with the interrupt mode (`MODE_INTERRUPT`). If that's the case the user also have to call the `getMotion()` function once to initialize the interrupts.
 
-#### Determining The Direction
+### Determining The Direction
 
 There are two ways to get the direction of the detected target. The first way is by polling actively the pin of the radar shield. This can be done with the following function:
 

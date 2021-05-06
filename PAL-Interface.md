@@ -9,7 +9,7 @@ For this shield, the platform resources that need to be provided are the followi
 
 The PAL interfaces are implemented as C++ pure virtual classes.
 
-### GPIO PAL API
+## GPIO PAL API
 
 * init()
 * deinit()
@@ -23,7 +23,7 @@ The PAL interfaces are implemented as C++ pure virtual classes.
 
 Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface]() Doxygen docs section. <!-- TODO: Doxy link to the PAL section -->
 
-### Timer PAL API
+## Timer PAL API
 
 * init()
 * deinit()

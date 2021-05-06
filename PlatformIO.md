@@ -10,11 +10,11 @@ With the project created, now the library and its dependencies can be configured
 
 In the environment section, the platform, board, and framework are specified. PlatformIO will take care of downloading and installing the dependencies.
 
-In the following example, we use the the *XMC1100 Evaluation Kit*:
+In the following example, we use the the *Arduino MKR1000*:
 ```
-[evn:xmc1100_boot_kit] //TODO:Check if this the right Platform
-platform = infineonxmc
-board = xmc1100_boot_kit
+[evn:mkr1000USB]
+platform = atmelsam
+board = mkr1000USB
 framework = arduino
 
 lib_deps=

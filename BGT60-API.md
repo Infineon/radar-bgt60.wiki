@@ -1,3 +1,5 @@
+# BGT60 Radar API
+
 List of the basic *BGT60* public API functions:
 
 * Bgt60()
