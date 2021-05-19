@@ -30,6 +30,7 @@ In this quick tutorial we will go through one of the C++ *BGT60* library example
         <td>    </td>
     </tr>
 </table>
+<!-- TODO: Add missing pictures and links -->
 
 ## Required Software
 
@@ -42,9 +43,9 @@ In this quick tutorial we will go through one of the C++ *BGT60* library example
 
 ### Hardware Setup
 
-The BGT60 needs to be connected with wires to a [compatible]() Raspberry Pi. One wiring example is depicted below. If you want to use different pins, you have have to change the desired pins in the constructor of the library. <!-- TODO: Add missing link -->
+The BGT60 needs to be connected with wires to a [compatible](Hardware-Platforms##SupportedMCUPlatforms) Raspberry Pi. One wiring example is depicted below. If you want to use different pins, you have have to change the desired pins in the constructor of the library.
 
-<img src="" width=500> <!-- TODO: Add wiring example -->
+<img src="img/Raspberry_Pi_wiring.png" width=700>
 
 **Note** :warning:: Make sure to connect the **GND-Pin** and the **VIN-Pin** of the radar shield **to the right pins on the Raspberry Pi**. Otherwise the board can be damaged.
 

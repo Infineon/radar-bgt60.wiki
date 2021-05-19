@@ -45,9 +45,9 @@ This page explains how to install and use the Python wrapper for the BGT60 Radar
 
 ### Hardware Setup
 
-The BGT60 needs to be connected with wires to a [compatible]() Raspberry Pi. One wiring example is depicted below. If you want to use different pins, you have have to change the desired pins in the constructor of the library. <!-- TODO: Add missing link -->
+The BGT60 needs to be connected with wires to a [compatible](Hardware-Platforms##SupportedMCUPlatforms) Raspberry Pi. One wiring example is depicted below. If you want to use different pins, you have have to change the desired pins in the constructor of the library.
 
-<img src="" width=500> <!-- TODO: Add wiring example -->
+<img src="img/Raspberry_Pi_wiring.png" width=700>
 
 **Note** :warning:: Make sure to connect the **GND-Pin** and the **VIN-Pin** of the radar shield **to the right pins on the Raspberry Pi**. Otherwise the board can be damaged.
 
@@ -72,7 +72,7 @@ sudo pip3 install 60ghz-radar
 
 ### Clone The Repository
 
-Once the library is installed clone the [60ghz-radar repository](). <!-- TODO: Add missing URL, also in the Code below -->
+Once the library is installed clone the [radar-bgt60 repository](). <!-- TODO: Add missing URL, also in the Code below -->
 ```
 git clone <url>
 ```
@@ -84,7 +84,3 @@ and execute the examples from the terminal:
 ```
 sudo python3 detectMotion.py
 ```
-
-
-
-
