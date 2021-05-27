@@ -86,6 +86,4 @@ sudo apt-get install git build-essential
 git clone https://github.com/Infineon/radar-bgt60
 ```
 
-
-
 **Now you're ready to go! Continue [here](RPi-Examples) to find out how the example codes can be compiled and tested.**
