@@ -2,7 +2,7 @@
 
 ## Compatibility
 
-The *BGT60LTR11AiP* 60 GHz radar in combination with this library is compatible with the following hardware platforms:
+The *BGT60LTR11AIP* 60 GHz radar in combination with this library is compatible with the following hardware platforms:
 
 <table>
     <tr>
@@ -68,11 +68,11 @@ It is assumed that you have already set up a compatible Raspberry Pi with the Ra
 * [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) or similar OS
 * Git
 * build-essential
-* Infineon's 60ghz-radar library (this library)
+* Infineon's radar-bgt60 library (this library)
 
 ## Library Installation
 
-The library itself doest not have to be installed. It is sufficient to clone it from GitHub to compile the example code. However, beforehand the required packets have to be installed:
+The library itself doest not have to be installed. It is sufficient to clone it from GitHub to compile the example code. However, beforehand the required packages have to be installed:
 
 ### Install Required Packages
 
@@ -83,7 +83,7 @@ sudo apt-get install git build-essential
 ### Clone This Library From GitHhub
 
 ```
-git clone https://github.com/Infineon/60ghz-radar.git
+git clone https://github.com/Infineon/radar-bgt60
 ```
 
 

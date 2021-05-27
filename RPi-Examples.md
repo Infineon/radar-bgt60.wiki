@@ -12,7 +12,7 @@ This example shows how to check for motion with the radar sensor. For this we us
 
 ### Hardware Setup
 
-In order to setup the hardware correctly check the following [section](RPi-Getting-Started####HardwareSetup).
+In order to setup the hardware correctly check the following [section](RPi-Getting-Started###HardwareSetup).
 
 ### Compile
 
@@ -46,7 +46,7 @@ This example shows how to determine the direction of the detected motion in fron
 
 ### Hardware Setup
 
-In order to setup the hardware correctly check the following [section](RPi-Getting-Started####HardwareSetup).
+In order to setup the hardware correctly check the following [section](RPi-Getting-Started###HardwareSetup).
 
 ### Compile
 
@@ -78,11 +78,11 @@ This example shows you how to use the interrupt functionality of the library. He
 
 ### Hardware Setup
 
-In order to setup the hardware correctly check the following [section](RPi-Getting-Started####HardwareSetup).
+In order to setup the hardware correctly check the following [section](RPi-Getting-Started###HardwareSetup).
 
 ### Compile
 
-:information_source: Please open the example source file at `src/framework/raspberrypi/examples/directionDetectionInterrupt.cpp` and read the comments first before compiling it. :information_source:
+:information_source: Please open the example source file at `src/framework/raspberrypi/examples/interruptMode.cpp` and read the comments first before compiling it. :information_source:
 
 Change to the Raspberry Pi framework folder:
 ```
