@@ -44,6 +44,3 @@ This example shows how to use the interrupt functionality of the library. In ord
 * Then we create variables of the internal types for motion (`Motion_t`) and direction (`Direction_t`) to store their values
 * Now we are checking for a set flag. If the flag is set we first read the corresponding pin for the motion detection (`getMotion()`) and check if motion was detected or not. And then we try to determine the direction of the motion with the `getDirection()` function. Afterwards the flag is reset. In case the flag is not set we do nothing and skip the functions
 * The previous step is continuously repeated in the loop
-
-
-<!-- TODO: The example may have to be changed depending on the changes of the library -->

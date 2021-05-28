@@ -40,8 +40,8 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
 
 * [Segger J-Link](https://www.segger.com/downloads/jlink) either for Windows or Linux
 * [Arduino IDE](https://www.arduino.cc/en/main/software) either for Windows or Linux
-* Installed XMC-for-Arduino for your Arduino IDE (in case you want to use a XMC-Board) <!-- TODO: Check if there are instructions somewhere how to add it to the IDE -->
-* This library installed in the Arduino IDE <!-- TODO: Also check! -->
+* Installed XMC-for-Arduino for your Arduino IDE (in case you want to use a XMC-Board), for instructions see [here](https://github.com/Infineon/XMC-for-Arduino#installation-instructions)
+* This library installed in the Arduino IDE, the instructions can be found [here](https://www.arduino.cc/en/guide/libraries)
 
 ### Tutorial
 

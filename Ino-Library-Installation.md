@@ -11,15 +11,15 @@ These installation processes are conveniently described in the official Arduino 
 
 ### Arduino IDE Library Manager
 
-Library name: ```60ghz-radar```
+Library name: ```radar-bgt60```
 
 ### Arduino IDE Manual Installation
 
-Download the desired .zip library version from the repository [releases]() section. <!-- TODO: Add link to Github repository -->
+Download the desired .zip library version from the repository [releases](https://github.com/Infineon/radar-bgt60/releases) section.
 
 :warning: As a general recommendation, downloading directly from the master branch should be avoided. Even if is should not, it could contain incomplete or faulty code.
 
-<img src="" width=200> <!-- TODO: Add picture from Github download zip button -->
+<img src="img/git_download_button_painted.jpg" width="400">
 
 ### PlatformIO
 

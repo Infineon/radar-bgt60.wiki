@@ -1,6 +1,6 @@
 # Python Getting Started
 
-This page explains how to install and use the Python wrapper for the BGT60 Radar library with the Raspberry Pi.
+This page explains how to install and use the Python wrapper for the BGT60 radar library with the Raspberry Pi.
 
 ## Overview
 
@@ -18,11 +18,11 @@ This page explains how to install and use the Python wrapper for the BGT60 Radar
     </tr>
     <tr>
         <td><a href="https://www.infineon.com/cms/en/product/evaluation-boards/demo-bgt60ltr11aip/">BGT60LTR11AIP</a></td>
-        <td><img src=""></td>
+        <td><img src="img/bgt60-without-background.png" width="200"></td>
     </tr>
     <tr>
-        <td><a href="RPI-Library-Installation###Compatibility">Compatible</a> Raspberry Pi</td>
-        <td>    </td>
+        <td><a href="https://www.raspberrypi.org/products/raspberry-pi-4-model-b/">Compatible</a> Raspberry Pi</td>
+        <td><a href="https://www.conrad.com/p/raspberry-pi-4-b-4-gb-4-x-15-ghz-raspberry-pi-2138865"><img src="img/raspberry_pi_4_without_background.png" width="200"></a></td>
     </tr>
     <tr>
         <td>8GB + microSD card for Raspberry Pi</td>
@@ -39,7 +39,7 @@ This page explains how to install and use the Python wrapper for the BGT60 Radar
 * python3 (tested with python3.7)
 * pip (for easy installation)
 * build-essential
-* Infineon 60ghz-radar library (this library)
+* Infineon's radar-bgt60 library (this library)
 
 ## Tutorial
 
@@ -47,7 +47,9 @@ This page explains how to install and use the Python wrapper for the BGT60 Radar
 
 The BGT60 needs to be connected with wires to a [compatible](Hardware-Platforms##SupportedMCUPlatforms) Raspberry Pi. One wiring example is depicted below. If you want to use different pins, you have have to change the desired pins in the constructor of the library.
 
+<a href="https://codetober.com/raspberry-pi-4-with-vnc/">
 <img src="img/Raspberry_Pi_wiring.png" width=700>
+</a>
 
 **Note** :warning:: Make sure to connect the **GND-Pin** and the **VIN-Pin** of the radar shield **to the right pins on the Raspberry Pi**. Otherwise the board can be damaged.
 
@@ -65,20 +67,20 @@ This library can be installed easily using `pip`. If you do not have `pip`instal
 ```
 sudo apt-get install python3-pip
 ```
-Afterwards you can install the Infineon *60ghz-radar-library* by typing the following again in the terminal:
+Afterwards you can install the Infineon *radar-bgt60-library* by typing the following again in the terminal:
 ```
-sudo pip3 install 60ghz-radar
+sudo pip3 install radar-bgt60
 ```
 
 ### Clone The Repository
 
-Once the library is installed clone the [radar-bgt60 repository](). <!-- TODO: Add missing URL, also in the Code below -->
+Once the library is installed clone the [radar-bgt60 repository](https://github.com/Infineon/radar-bgt60).
 ```
-git clone <url>
+git clone https://github.com/Infineon/radar-bgt60.git
 ```
 Navigate to the example folder
 ```
-cd 60ghz-radar/src/framework/raspberrypi/examples_py
+cd radar-bgt60/src/framework/raspberrypi/examples_py
 ```
 and execute the examples from the terminal:
 ```

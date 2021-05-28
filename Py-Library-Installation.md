@@ -10,4 +10,4 @@ sudo pip3 install multi-half-bridge
 ```
 again into the command line.
 
-The corresponding PyPI package can be found in this [link](https://pypi.org/project/60ghz-radar/). <!-- TODO: Add the pip package to PyPI -->
+The corresponding PyPI package can be found in this [link](https://pypi.org/project/radar-bgt60/). <!-- TODO: Add the pip package to PyPI -->

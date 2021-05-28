@@ -19,9 +19,9 @@ framework = arduino
 
 lib_deps=
 # Using a library name
-60ghz-radar //TODO:Change to final name
+radar-bgt60
 
 #Using the repository URL
-    https://github.com/Infineon/60ghz-radar.git#master //TODO:Change to final URL
+https://github.com/Infineon/radar-bgt60.git#master
 ```
 <!-- You can also simply take the platform.ini file from the main *BGT60* repo. This file includes all settings for using this library with different platforms: -->
