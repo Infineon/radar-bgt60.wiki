@@ -83,11 +83,13 @@ With everything ready, now we are going to upload and run one of the library exa
 
     In case you want to write your own sketch, you can include the library of the 60 GHz radar quite easily. The first option would be to take the one of the already existing examples and change the code as desired. Or you create a completely new sketch.
 
-    If you choose the second option you have to include the library first. This can be done via *Sketch -> Include Library -> BGT60*. Now you should see `#include <bgt60-ino.hpp>` in your file. This means the header-file of the library is included and you can use it from now on. You can also just write the same line of code yourself. It is not mandatory use the taskbar for this.
+    If you choose the second option you have to include the library first. This can be done via *Sketch -> Include Library -> BGT60*. Now you should see `#include <bgt60-ino.hpp>` in your file. This means the header-file of the library is included and you can use it from now on. You can also just write the same line of code yourself. It is not mandatory to use the taskbar for this.
 
     Now you can create an object of the class with the following line of code:
     ```
-    Bgt60Ino yourClassName = Bgt60Ino();
+    Bgt60Ino radar(TD, PD);
     ```
+
+    The first argument is the tDet pin, and the second the pDet pin. If you are using one of the default platform configurations, these will be already set in the `btg60-platf-ino.hpp` file. You just need include it in your sketch. 
 
     With this class you now have access to all the public functions of Arduino API. For more information take a look into the [Arduino API](Arduino-API) section.

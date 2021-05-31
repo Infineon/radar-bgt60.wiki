@@ -4,9 +4,9 @@ This library can be installed easily using `pip`. If you do not have `pip`instal
 ```
 sudo apt-get install python3-pip
 ```
-into the command line of your Raspberry Pi. Afterwards you can install the Infineon *60ghz-radar-library* by typing
+into the command line of your Raspberry Pi. Afterwards you can install the Infineon *BGT60 Radar Library* by typing
 ```
-sudo pip3 install multi-half-bridge
+sudo pip3 install radar-bgt60
 ```
 again into the command line.
 

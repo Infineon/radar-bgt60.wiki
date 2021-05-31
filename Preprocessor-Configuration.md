@@ -4,7 +4,7 @@ The *src/config* sources provides the C-macro level library configuration.
 
 Through defines configuration the different modules of the library are conditionally compiled. Thus, only the code needed is added to the binary. The main selectable parameters are:
 
-* **Software Framework**: ```#ifdef/#ifnedf``` guards are added to all source files for the framework specific sources. Through of the ```#define``` parameters, the development framework can selected.
+* **Logger**. The entire logger and the individual software modules and/or debugging level traces can be enabled or disable via these macro group.
 
 ## Config Files
 
