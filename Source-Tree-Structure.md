@@ -30,4 +30,4 @@ Additional folders for utilities and metadata files (i.e. makefiles, manifests, 
 
 Currently exceptions to this structure are found for backward compatibility reasons. Particularly, in order to keep the repository as an Arduino library, which requires to comply with the [Arduino Library Specification 1.5](https://arduino.github.io/arduino-cli/library-specification/).
 
-Future revision will relocate these files more consistent with the proposed architecture, and consider separate release repositories for specific framework toolchain requirements. <!-- TODO: Check if this section is not outdated already -->
+Future revision will relocate these files more consistent with the proposed architecture, and consider separate release repositories for specific framework toolchain requirements.

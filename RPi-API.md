@@ -16,7 +16,7 @@ This is creating an object of the *Bgt60Rpi* class with the name *radar*. This n
 
 ### Initialize The Radar
 
-To initialize all the necessary peripherals of the shield, you can call the begin-function of the class as following:
+To initialize all the necessary peripherals of the shield, you can call the init-function of the class as following:
 
 ```
 radar.init()
@@ -51,7 +51,7 @@ This function checks the actual state of the phase-detect-pin and returns, depen
 The user has the opportunity to attach user defined callback-function. This can be done with the following function:
 
 ```
-radar.enableInterrupt(void (*cback) (void *))
+radar.enableInterrupt(void (*cback) (void))
 ```
 
-In this function we attach the callback-function passed as argument to both pins, so the target- and phase-pin. In case the sensor detects motion or stop to detects motion the function will be triggered. Also a change of direction, so a change at the phase-pin will trigger the callback-function. This means you can be sure that either the motion "state" or the direction of the motion has changed and you can perform what ever you like in the callback-function. For example you can set a flag which indicates that something has changed and then depending on this flag check the state of the radar with corresponding functions.
+In this function we attach the callback-function passed as argument to both pins, so the target- and phase-pin. In case the sensor detects motion or stops to detect motion the function will be triggered. Also a change of direction, so a change at the phase-pin will trigger the callback-function. This means you can be sure that either the motion "state" or the direction of the motion has changed and you can perform what ever you like in the callback-function. For example you can set a flag which indicates that something has changed and then depending on this flag check the state of the radar with the corresponding functions.
