@@ -8,7 +8,7 @@ Implement the abstract PAL interface for your framework. The **GPIO class** and 
 
 The Doxygen comments on the "src/pal/gpio.hpp" and "src/pal/timer.hpp" describe the required behavior of each function of the [PAL Interface](PAL-Interface).
 
-Consider the existing framework implementations as reference examples for your design: "src/framework/sample_framework/pal". SOme of the functions are optional depending on your framework and intended usage of the library.
+Consider the existing framework implementations as reference examples for your design: "src/framework/sample_framework/pal". Some of the functions are optional depending on your framework and intended usage of the library.
 
 That is the case of init() and deinit(), which take care of the hardware peripherals ini- and de-initialization. If this is done in your main application (or somewhere else outside the library), there is no need of delegating such initialization to the BGT60 library. The definition of the these functions can just be a return with the success return code.
 
@@ -33,7 +33,7 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
     ```
     While it does not seem to simplify much in number of arguments, an Arduino developer can simply pass the pin number as argument and does not need to deal with the (probably unknown) GPIO classes, neither specify further GPIO configuration as the mode (input, output, pull-up, ...), positive/negative logic, ect.
 
-    AS for the constructor, the same philosophy can be applied to other functions of the public API. In case of Arduino, as a hobbyist and makers environment, clarity and simplicity might prevail over configurability and functionality. Therefore, the [wrapper API](Arduino-API) further hides, group or eliminate certain functionalities.
+    As for the constructor, the same philosophy can be applied to other functions of the public API. In case of Arduino, as a hobbyist and makers environment, clarity and simplicity might prevail over configurability and functionality. Therefore, the [wrapper API](Arduino-API) further hides, group or eliminate certain functionalities.
 
     For each ecosystem and framework, any other criteria can be chosen, hopefully matching as well its code conventions, implementation principles and paradigms.
 
@@ -42,7 +42,7 @@ The following part does not apply to the *BGT60* library as it is not used here 
 2. Define structures with the hardware configuration parameters pre-configured for the ported, stacked evaluation kit based hardware platforms. For existing hardware peripheral break-out boards and shields hardware connections with the base MCU evaluation boards, the GPIO ports (and the timer instances) might be are already fixed.
 
     A constructor accepting as argument these predefined configuration can make life much easier to the library users.
-
+    <!-- TODO: adapt for radar bgt ?? or remove -->
     Considering again the Arduino API as example, a constructor is provided which accepts ```PlatformIno_t``` structures, in this case for the Hall-Switch:
 
     ```

@@ -37,7 +37,7 @@ In this quick tutorial we will go through one of the C++ *BGT60* library example
 * [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) or similar
 * Git
 * build-essential
-* Infineon radar-bgt60 library (this library)
+* Infineon's radar-bgt60 library (this library)
 
 ## Tutorial
 
