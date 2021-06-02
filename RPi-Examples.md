@@ -1,5 +1,3 @@
-# Raspberry Pi Examples
-
 The following examples are provided for the Raspberry Pi:
 
 :warning: **Important**: Before running these examples make sure that all requirements are installed properly as explained [here](RPi-Library-Installation).

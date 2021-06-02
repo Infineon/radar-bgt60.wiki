@@ -1,4 +1,3 @@
-# Python Examples
 The following examples show how to use the Python wrapper of the radar-bgt60 library with the BGT60LTR11AIP shield together with the Raspberry Pi.
 
 **Note**:- Before running the examples the Raspberry Pi needs to be ready with the library installed and the repository cloned as described [here](Py-Getting-Started).

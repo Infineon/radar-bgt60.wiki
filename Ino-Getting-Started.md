@@ -51,17 +51,19 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
 
 1. **Include the XMC boards in the IDE (if a XMC is used)**. The official Arduino boards are already available in the Arduino software, but other third party boards as the Infineon XMC MCU based, need to be explicitly included. Follow the instructions in the [link](https://github.com/Infineon/XMC-for-Arduino#installation-instructions) to add the XMC board family to the Arduino IDE.
 
-2. **Install the library**. In the Arduino IDE, go to the menu *Sketch > Include library > Library Manager*. Type **60ghz-radar** and install the library.
+2. **Install the library**. In the Arduino IDE, go to the menu *Sketch > Include library > Library Manager*. Type **radar-bgt60** and install the library.
 
 <img src="" width=500> <!-- TODO: Create a picture of the Library Manager in Arduino with the BGT60 library -->
 
-3. **Additional**. Install additionally the Segger J-Link if you use an Infineon XMC1100 BootKit, XMC4700 RelaxKit or any other XMC-Board.
+1. **Additional**. Install additionally the Segger J-Link if you use an Infineon XMC1100 BootKit, XMC4700 RelaxKit or any other XMC-Board.
 
 #### Hardware Setup
 
 The *BGT60* shield needs to be plugged into the right pin-headers in case you're using a MKR-Board from Arduino. In case you want to use the shield with another MCU, like the XMC1100 BootKit, use jumper cables to connect the shield to board.
-<!-- TODO: Maybe provide a schematic or a picture how to connect the shield and the MCU -->
-As soon as you connect the radar to the controller board you can plug in the microUSB-cable into the controller and connect everything to your computer.
+
+<img src="img/Stack_without_background.png" width=500>
+
+As soon as you connected the radar to the controller board you can plug in the microUSB-cable into the controller and connect everything to your computer.
 
 #### Ready To Go!
 
@@ -69,7 +71,7 @@ With everything ready, now we are going to upload and run one of the library exa
 
 1. **Example detectMotion**
 
-    Take the *detectMotion* example from the *File -> Example -> BGT60 -> detectMotion* menu and compile the example.
+    Take the *detectMotion* example from the *File -> Example -> radar-bgt60 -> detectMotion* menu and compile the example.
 
     Before you can upload the sketch to your desired MCU board you have to chose the right platform. This can be done under *Tools -> Board -> desiredPlatform -> desiredBoard*.
 
@@ -83,13 +85,13 @@ With everything ready, now we are going to upload and run one of the library exa
 
     In case you want to write your own sketch, you can include the library of the 60 GHz radar quite easily. The first option would be to take the one of the already existing examples and change the code as desired. Or you create a completely new sketch.
 
-    If you choose the second option you have to include the library first. This can be done via *Sketch -> Include Library -> BGT60*. Now you should see `#include <bgt60-ino.hpp>` in your file. This means the header-file of the library is included and you can use it from now on. You can also just write the same line of code yourself. It is not mandatory to use the taskbar for this.
+    If you choose the second option you have to include the library first. This can be done via *Sketch -> Include Library -> radar-bgt60*. Now you should see `#include <bgt60-ino.hpp>` in your file. This means the header-file of the library is included and you can use it from now on. You can also just write the same line of code yourself. It is not mandatory to use the taskbar for this.
 
     Now you can create an object of the class with the following line of code:
     ```
     Bgt60Ino radar(TD, PD);
     ```
 
-    The first argument is the tDet pin, and the second the pDet pin. If you are using one of the default platform configurations, these will be already set in the `btg60-platf-ino.hpp` file. You just need include it in your sketch. 
+    The first argument is the tDet pin, and the second the pDet pin. If you are using one of the default platform configurations, these will be already set in the `btg60-platf-ino.hpp` file. You just need include it in your sketch.
 
     With this class you now have access to all the public functions of Arduino API. For more information take a look into the [Arduino API](Arduino-API) section.

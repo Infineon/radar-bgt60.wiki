@@ -1,5 +1,3 @@
-# Porting Guide
-
 Porting the library to a new software development framework and hardware platform entails the implementation of the corresponding *GPIO* and *Timer* PAL classes. In the following sections, some additional explanations and hints are provided:
 
 ## Framework PAL Implementation
@@ -23,13 +21,13 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
     For example, the core library of the base constructor is defined like this:
 
     ```
-    Bgt60(GPIO *tDet, GPIO *pDet, MeasMode_t mode);
+    Bgt60(GPIO *tDet, GPIO *pDet);
     ```
 
     is wrapped for Arduino like this:
 
     ```
-    Bgt60Ino(uint8_t targetDet, uint8_t phaseDet, MeasMode_t pinMode)
+    Bgt60Ino(uint8_t targetDet, uint8_t phaseDet)
     ```
     While it does not seem to simplify much in number of arguments, an Arduino developer can simply pass the pin number as argument and does not need to deal with the (probably unknown) GPIO classes, neither specify further GPIO configuration as the mode (input, output, pull-up, ...), positive/negative logic, ect.
 
@@ -39,21 +37,27 @@ To illustrate this approach, it is easier to evaluate a concrete implementation 
 
 The following part does not apply to the *BGT60* library as it is not used here but the framework concept allows such definitions. So this part is only here for completeness. Please refer to other Infineon framework libraries like the [*Hall Switch*](https://github.com/Infineon/hall-switch) or the [*High-Side-Switch*](https://github.com/Infineon/high-side-switch) which are using this concept.
 
-2. Define structures with the hardware configuration parameters pre-configured for the ported, stacked evaluation kit based hardware platforms. For existing hardware peripheral break-out boards and shields hardware connections with the base MCU evaluation boards, the GPIO ports (and the timer instances) might be are already fixed.
+2. It is also recommended to create predefined standard pinout for different platforms. This will avoid wrong pin assignments on the user side and will reduce the amount of time the user needs to configure the library new for a different platform he wants to use.
 
-    A constructor accepting as argument these predefined configuration can make life much easier to the library users.
-    <!-- TODO: adapt for radar bgt ?? or remove -->
-    Considering again the Arduino API as example, a constructor is provided which accepts ```PlatformIno_t``` structures, in this case for the Hall-Switch:
+    In this library this is done with simple `#ifdef` and `#elif` statements which configure the two pins TD and PD depending on the chose platform:
 
     ```
-    HallSwitchIno(PlatformIno_t hwPlatf, HallSwitch::CBack_t cBack = NULL);
-    ```
-    Then in *"src/framework/arduino/wrapper/hall-platf-ino.hpp"* some hardware platforms (the validated ones) are already provided:
-    ```
-    extern PlatformIno_t TLE4964_3M_S2Go_XMC2Go;        /**< TLE4964 3M Shield 2Go + XMC2Go Stack */
+    #ifdef ARDUINO_SAMD_MKR1000
 
-    extern PlatformIno_t TLE4964_3M_S2Go_ArduinoUno;    /**< TLE4964 3M Shield 2Go + MyIoT + Arduino Uno Form Factor */
+    #define TD 16
+    #define PD 17
 
-    extern PlatformIno_t TLE4922_2GoKit;                /**< TLE4922 Kit 2Go */
+    #elif defined(ARDUINO_SAMD_MKRWIFI1010)
+
+    #define TD 16
+    #define PD 17
+
+    #elif ...
+
+
+    #else
+    #warning "You did not define a supported platform! \
+    Please make sure you're using a platform that is officially \
+    supported by the library. Have a look in the Wiki for more information."
     ```
-    Its definition can be found in the corresponding *.cpp* file.
+    The user also gets a warning if a undefined platform is used.

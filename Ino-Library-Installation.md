@@ -1,5 +1,3 @@
-# Arduino Library Installation
-
 The library can be installed in several ways:
 
 * Arduino IDE library manager

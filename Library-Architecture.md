@@ -1,5 +1,3 @@
-# Library Architecture
-
 The *BGT60* library follows the architecture pattern shown in the diagram below:
 
 <img src="img/ifx-gen-arch.png" width=350>

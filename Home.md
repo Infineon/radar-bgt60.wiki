@@ -1,5 +1,3 @@
-# Home
-
 Welcome to the **Infineon 60 GHz Radar C++ library** docs!
 
 <img src="img/bgt60-sensor.jpg" style="max-width:100%;" width="200">
