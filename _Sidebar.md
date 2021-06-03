@@ -7,6 +7,7 @@
  > <a href="Source-Tree-Structure">Source Tree Structure</a><br>
  > <a href="Preprocessor-Configuration">Preprocessor Configuration</a><br>
  > <a href="Porting-Guide">Porting Guide</a><br>
+ > <a href="Doxygen-Docs">Doxygen Docs</a><br>
 
 <a href="Hardware-Platforms"><b>3. Hardware Platforms</b></a><br>
 
