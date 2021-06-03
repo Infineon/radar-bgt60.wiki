@@ -1,5 +1,3 @@
-# PlatformIO
-
 ## Introduction
 
 If you are new to PlatformIO, download and install Visual Studio Code first and then the PlatformIO plugin. Please follow the instructions on the [official website](https://docs.platformio.org/en/latest/integration/ide/pioide.html). Then go through [this tutorial](https://diyprojects.io/install-ide-platformio-extension-visual-studio-code-vscode-windows-32-bit-linux/#.XOVQP44zYnI) to get started with PlatformIO in VSCode and create a new project.
@@ -24,4 +22,4 @@ radar-bgt60
 #Using the repository URL
 https://github.com/Infineon/radar-bgt60.git#master
 ```
-<!-- You can also simply take the platform.ini file from the main *BGT60* repo. This file includes all settings for using this library with different platforms: -->
+You can also simply take the platform.ini file from the main *BGT60* repo. This file includes all settings for using this library with different platforms.

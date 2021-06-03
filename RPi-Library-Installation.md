@@ -1,5 +1,3 @@
-# Raspberry Library Installation
-
 ## Compatibility
 
 The *BGT60LTR11AIP* 60 GHz radar in combination with this library is compatible with the following hardware platforms:

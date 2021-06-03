@@ -1,5 +1,3 @@
-# Python Getting Started
-
 This page explains how to install and use the Python wrapper for the BGT60 radar library with the Raspberry Pi.
 
 ## Overview

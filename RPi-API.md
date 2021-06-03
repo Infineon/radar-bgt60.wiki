@@ -1,8 +1,6 @@
-# Raspberry Pi API
-
 ## Basic API Usage
 
-Full documentation [here]() <!-- TODO: Add the doxygen link here-->
+Full documentation [here](https://symmetrical-giggle-c81efb9a.pages.github.io/d4/d81/classBgt60Rpi.html)
 
 ### Create An Object From The `Bgt60Rpi` Class
 

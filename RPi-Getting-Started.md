@@ -1,5 +1,3 @@
-# Raspberry Pi Getting Started
-
 ## Overview
 
 In this quick tutorial we will go through one of the C++ *BGT60* library examples available for the BGT60LTR11AIP shield and the Raspberry Pi.

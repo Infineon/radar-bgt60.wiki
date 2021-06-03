@@ -1,5 +1,3 @@
-# Hardware Platforms
-
 This library is designed for multiple platforms with Arduino/Genuino compatible headers and different SDKs. The following hardware platforms are compatible and tested:
 
 <table>

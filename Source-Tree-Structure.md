@@ -1,5 +1,3 @@
-# Source Tree Structure
-
 The source folder structure is organized according to the described architecture in the [library architecture](Library-Architecture) section:
 
 ```

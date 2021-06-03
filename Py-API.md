@@ -1,5 +1,3 @@
-# Python API
-
 ## Basic API Usage
 
 ### Create An Object From The `Bgt60Rpi` Class

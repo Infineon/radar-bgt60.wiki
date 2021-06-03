@@ -1,5 +1,3 @@
-# Examples
-
 ## List of examples
 
 To run this examples use either the Arduino IDE or something similar like the [PlatformIO](https://platformio.org/platformio-ide?utm_source=github&utm_medium=xmc-for-arduino) extension for [VS Code](https://code.visualstudio.com/) or [Atom](https://atom.io/).
