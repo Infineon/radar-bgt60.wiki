@@ -19,7 +19,7 @@ The PAL interfaces are implemented as C++ pure virtual classes.
 * enable()
 * disable()
 
-Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface](https://symmetrical-giggle-c81efb9a.pages.github.io/d9/d00/classbgt60_1_1GPIO.html) Doxygen docs section.
+Find the complete specification for each function of the GPIO PAL interface in the [PAL Interface](https://infineon.github.io/radar-bgt60/d3/d5d/group__pal.html) Doxygen docs section.
 
 ## Timer PAL API
 
@@ -32,4 +32,4 @@ Find the complete specification for each function of the GPIO PAL interface in t
 * delayMilli()
 * delayMicro()
 
-Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://symmetrical-giggle-c81efb9a.pages.github.io/d6/d39/classbgt60_1_1Timer.html) Doxygen docs section.
+Find the complete specification for each function of the Timer PAL interface in the [PAL Interface](https://infineon.github.io/radar-bgt60/d3/d5d/group__pal.html) Doxygen docs section.

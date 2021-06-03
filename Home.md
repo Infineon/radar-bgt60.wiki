@@ -20,7 +20,7 @@ This software enables the usage of the Infineon 60 Ghz Radar in embedded systems
         <td>List of supported microcontroller platforms</td>
     </tr>
     <tr>
-        <td><<a href="Software-Frameworks"><b>4. Software Frameworks</b></td>
+        <td><a href="Software-Frameworks"><b>4. Software Frameworks</b></td>
         <td>List of supported embedded software frameworks and specific APIs</td>
     </tr>
     <tr>
