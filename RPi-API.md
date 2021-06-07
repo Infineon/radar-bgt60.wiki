@@ -1,6 +1,6 @@
 ## Basic API Usage
 
-Full documentation [here](https://symmetrical-giggle-c81efb9a.pages.github.io/d4/d81/classBgt60Rpi.html)
+Full documentation [here](https://infineon.github.io/radar-bgt60/d2/d1d/group__rpiApi.html)
 
 ### Create An Object From The `Bgt60Rpi` Class
 

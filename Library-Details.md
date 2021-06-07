@@ -6,7 +6,7 @@ The library concept follows a framework setup which can be easily adapted to any
         <td>Details in the framework architecture</td>
     </tr>
     <tr>
-        <td><a href="BGT60-Radar-API">BGT60 Radar API</a></td>
+        <td><a href="BGT60-API">BGT60 Radar API</a></td>
         <td>Application layer functions of the library</td>
     </tr>
     <tr>

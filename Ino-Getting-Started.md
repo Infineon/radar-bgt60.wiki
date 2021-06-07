@@ -23,7 +23,7 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
         <td style="text-align:center; vertical-align:middle"><img src="img/MKR1000.jpg" width=200><br>or other MKR-Boards from Arduino<br>&<br><img src="img/XMC1100.jpg" width=200><br>or other XMC-Boards from Infineon</td>
     </tr>
     <tr>
-        <td style="text-align:center; vertical-align:middle"><a href="">60 GHz Radar Shield</a></td>
+        <td style="text-align:center; vertical-align:middle">60 GHz Radar Shield</td>
         <td style="text-align:center; vertical-align:middle"><img src="img/bgt60-without-background.png" width=200></td>
     </tr>
     <tr>
