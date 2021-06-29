@@ -1,17 +1,15 @@
-# Arduino Getting Started
-
-### Overview
+## Overview
 
 In this quick tutorial we will go through the installation for the Arduino IDE.
 
-### Required Experience
+## Required Experience
 
 * Experience level: beginner
 * Basic computer user level
 * Basic programming skills (C/C++)
 * Basic soldering skills (recommended)
 
-### Required Hardware
+## Required Hardware
 
 <table>
     <tr>
@@ -36,16 +34,16 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
     </tr>
 </table>
 
-### Required Software
+## Required Software
 
 * [Segger J-Link](https://www.segger.com/downloads/jlink) either for Windows or Linux
 * [Arduino IDE](https://www.arduino.cc/en/main/software) either for Windows or Linux
 * Installed XMC-for-Arduino for your Arduino IDE (in case you want to use a XMC-Board), for instructions see [here](https://github.com/Infineon/XMC-for-Arduino#installation-instructions)
 * This library installed in the Arduino IDE, the instructions can be found [here](https://www.arduino.cc/en/guide/libraries)
 
-### Tutorial
+## Tutorial
 
-#### Software Installation
+### Software Installation
 
 0. **Install the Arduino IDE**. If you are new to Arduino, please [download](https://www.arduino.cc/en/Main/Software) the program and install it first.
 
@@ -57,7 +55,7 @@ In this quick tutorial we will go through the installation for the Arduino IDE.
 
 1. **Additional**. Install additionally the Segger J-Link if you use an Infineon XMC1100 BootKit, XMC4700 RelaxKit or any other XMC-Board.
 
-#### Hardware Setup
+### Hardware Setup
 
 The *BGT60* shield needs to be plugged into the right pin-headers in case you're using a MKR-Board from Arduino. In case you want to use the shield with another MCU, like the XMC1100 BootKit, use jumper cables to connect the shield to board.
 
@@ -65,7 +63,7 @@ The *BGT60* shield needs to be plugged into the right pin-headers in case you're
 
 As soon as you connected the radar to the controller board you can plug in the microUSB-cable into the controller and connect everything to your computer.
 
-#### Ready To Go!
+### Ready To Go!
 
 With everything ready, now we are going to upload and run one of the library examples.
 
